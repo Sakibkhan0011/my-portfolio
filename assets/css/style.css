@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+h1 h2 h3 h4 h5 h6 p ul ol span{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+a{
+    text-decoration: none;
+}
+
+ul ol{
+    list-style: none;
+}
+
+.btn{
+    padding: 18px 43px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    border-radius: 20px;
+}
+
+.btn--primary{
+    background:#003BFF;
+    color: white;
+}
+.btn--primary:hover{
+    background-color: white;
+    color: #003BFF;
+    border: 1px solid #000;
+}
+.btn--outline{
+    padding: 16px 18px;
+    color: #353535;
+    border: 1px solid #000;
+}
+.btn--outline:hover{
+    background-color: black;
+    color: white;
+}
+
+/* END OF COMMON CSS*/
+
+
+
+/* NAV START HERE*/
+#mymenu a{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 28px 5px;
+    border-bottom: 1px solid transparent;
+}
+#mymenu a:hover,
+#mymenu a.active{
+   border-color: #353535;
+}
+
+/* NAV ENDS HERE*/
+
+/* BANNER SECTION START HERE */
+
+#banner{
+    padding: 56px 0 0 0;
+}
+
+#banner h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+#banner h1{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+
+#banner p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+}
+
+.social-link{
+    padding: 68px 0 0 0;
+}
+
+/* BANNER SECTION ENDS HERE */
+
+
+/* ABOUT SECTION START HERE */
+
+#about{
+    padding: 100px 0 0 0 ;
+}
+#about h1{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+}
+
+#about h5{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+}
+#about a{
+    margin: 30px 0 0 0 ;
+}
+
+.about-section{
+    background: url("../img/about-bg.png") no-repeat center/cover;
+    color: #fff;
+
+}
+/* ABOUT SECTION ENDS HERE */
+
+/* CARD SECTION START HERE */
+#card{
+    padding: 151px 0 166px 0;
+}
+/* CARD SECTION END HERE */
